@@ -1,0 +1,9 @@
+Build a one-page newspaper front page, "The Halcyon Gazette", summing up
+Sunday 6 December 2026 in a single 1024x1024 image drawn entirely by
+hand with Python Pillow: masthead and date line, a lead story on the
+Reko Diq mine siege ending with eight hostages killed, a second story on
+Houthi missiles and drones targeting Riyadh for a third night, a third
+story on Gaza flooding as winter bites, plus an IN BRIEF strip (Fujian
+tunnel fire, MI6 Ukraine toll, corgis in London) and a sources footer.
+Every scene is drawn from scratch with Pillow primitives; every fact is
+verified against real reporting of 6 December 2026.
