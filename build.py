@@ -141,10 +141,14 @@ def draw_night_scene(draw, x0, y0, x1, y1):
             for wx in range(x0 + dx + 5, x0 + dx + tw - 4, 10):
                 if (wx + wy) % 20 == 0:
                     draw.rectangle([wx, wy, wx + 3, wy + 4], fill=(255, 214, 110))
-    # missile arc with flame
-    draw.arc([x0 + 20, y0 - 30, x0 + 300, y0 + 110], start=200, end=330,
-             fill=(255, 255, 255), width=2)
-    draw.ellipse([x0 + 96, y0 + 44, x0 + 104, y0 + 52], fill=(255, 200, 90))
+    # missile arc with flame: a clear trail rising from the skyline to the
+    # intercept burst. The old arc sat mostly above the scene, so only a
+    # faint scratch showed inside the box and the flame floated off the trail.
+    draw.arc([x0 + 20, y0 + 20, x0 + 280, y0 + 150], start=185, end=300,
+             fill=(255, 255, 255), width=3)
+    # flame on the trail, at 220 degrees of the same ellipse
+    draw.ellipse([x0 + 45, y0 + 38, x0 + 55, y0 + 48], fill=(255, 200, 90))
+    draw.ellipse([x0 + 47, y0 + 40, x0 + 53, y0 + 46], fill=(255, 230, 150))
     # intercept burst
     cx, cy = x0 + 205, y0 + 34
     for ang in range(0, 360, 45):
